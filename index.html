@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EkoHerojus - Mano Įpročiai</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<nav>
+<div class="logo">🌿 EkoHerojus</div>
+<div class="menu">
+<a href="index.html" class="active">Pagrindinis</a>
+<a href="stats.html">Statistika</a>
+<a href="about.html">Apie projektą</a>
+</div>
+</nav>
+<main class="container">
+<section class="hero-section">
+<div class="card character-card">
+<h3>Tavo Personažas</h3>
+<div class="character-display">
+<img id="character-img" src="IMG_20260314_231027_793.PNG" alt="Personažas">
+</div>
+<div class="character-customizer">
+<p>Taškai: <span id="total-points">0</span></p>
+<p>Serija: <span id="streak-count">0</span> d. 🔥</p>
+<div class="controls">
+<label>Odos spalva: <input type="color" id="skin-color" value="#ffe0bd"></label>
+<label>Plaukų spalva: <input type="color" id="hair-color" value="#ff8c00"></label>
+</div>
+</div>
+</div>
+<div class="card tasks-card">
+<h3>Šios dienos iššūkiai <span id="current-date"></span></h3>
+<div id="tasks-container">
+<h4>Lengvas lygis (+5 taškai)</h4>
+<ul id="easy-tasks"></ul>
+<h4>Vidutinis/Sunkus lygis (+10-15 taškų)</h4>
+<ul id="hard-tasks"></ul>
+</div>
+<button id="complete-day-btn" class="btn-primary">Užbaigti dieną</button>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
